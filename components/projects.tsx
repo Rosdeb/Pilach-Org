@@ -172,6 +172,7 @@ const projects: Project[] = [
       "Koko App is a mobile device-control project for managing connected hardware from one place, including light control, volume adjustment, alarms, screen lock, sleep timers, Wi-Fi FTP file-system transfer, classic media playback, and BLE-based device communication.",
     websiteLink: "https://kokocreates.com/",
     appStoreLink: "https://apps.apple.com/app/koko-creates/id6759178175",
+    playStoreLink: "https://play.google.com/store/apps/details?id=com.kokocreates.kokoapp",
     screenshots: shots([
       ["/koko_1.jpeg", "Koko App splash screen"],
       ["/koko_login.jpeg", "Koko App login screen"],
